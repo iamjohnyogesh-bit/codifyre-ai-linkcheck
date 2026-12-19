@@ -230,6 +230,15 @@ main{align-items:start;}
 .col i{border-radius:8px 8px 0 0;}
 
 .bar b{margin-left:12px;}
+
+/* grid items shrink so wide tables scroll inside their card instead of widening the page */
+main>*{min-width:0;}
+section{min-width:0;}
+.scroll{max-width:100%;}
+@media (max-width:640px){
+  th,td{white-space:normal; padding:10px 12px;}
+  .card,.panel,section{border-radius:18px;}
+}
 """
 
 JS = """
